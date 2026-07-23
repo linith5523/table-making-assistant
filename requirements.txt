@@ -1,0 +1,6 @@
+streamlit
+plotly
+matplotlib
+google-generativeai
+numpy
+pandas
